@@ -1,0 +1,18 @@
+{
+    "project_name":       "bootloader",
+    "project_path":       "D:/esp-who/esp-idf/components/bootloader/subproject",
+    "build_dir":          "D:/esp-who/examples/single_chip/camera_web_server_fixed/build/bootloader",
+    "config_file":        "D:/esp-who/examples/single_chip/camera_web_server_fixed/sdkconfig",
+    "config_defaults":    "",
+    "app_elf":            "bootloader.elf",
+    "app_bin":            "bootloader.bin",
+    "git_revision":       "v4.0-276-g57a5a486ff",
+    "phy_data_partition": "",
+    "monitor_baud" : "115200",
+    "config_environment" : {
+        "COMPONENT_KCONFIGS" : "D:/esp-who/esp-idf/components/efuse/Kconfig;D:/esp-who/esp-idf/components/esp32/Kconfig;D:/esp-who/esp-idf/components/esp_common/Kconfig;D:/esp-who/esp-idf/components/log/Kconfig;D:/esp-who/esp-idf/components/spi_flash/Kconfig",
+        "COMPONENT_KCONFIGS_PROJBUILD" : "D:/esp-who/esp-idf/components/bootloader/Kconfig.projbuild;D:/esp-who/esp-idf/components/esptool_py/Kconfig.projbuild;D:/esp-who/esp-idf/components/partition_table/Kconfig.projbuild"
+    },
+    "build_components" : [ "bootloader", "bootloader_support", "efuse", "esp32", "esp_common", "esp_rom", "esptool_py", "log", "main", "micro-ecc", "partition_table", "soc", "spi_flash", "xtensa", "" ],
+    "build_component_paths" : [ "D:/esp-who/esp-idf/components/bootloader", "D:/esp-who/esp-idf/components/bootloader_support", "D:/esp-who/esp-idf/components/efuse", "D:/esp-who/esp-idf/components/esp32", "D:/esp-who/esp-idf/components/esp_common", "D:/esp-who/esp-idf/components/esp_rom", "D:/esp-who/esp-idf/components/esptool_py", "D:/esp-who/esp-idf/components/log", "D:/esp-who/esp-idf/components/bootloader/subproject/main", "D:/esp-who/esp-idf/components/bootloader/subproject/components/micro-ecc", "D:/esp-who/esp-idf/components/partition_table", "D:/esp-who/esp-idf/components/soc", "D:/esp-who/esp-idf/components/spi_flash", "D:/esp-who/esp-idf/components/xtensa", "" ]
+}
